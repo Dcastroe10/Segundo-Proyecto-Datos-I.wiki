@@ -1,1 +1,1 @@
-https://github.com/Dcastroe10/Segundo-Proyecto-Datos-I/blob/main/Diagrama%20de%20Clases.drawio.png
+![](https://github.com/Dcastroe10/Segundo-Proyecto-Datos-I/blob/main/Diagrama%20de%20Clases.drawio.png)
